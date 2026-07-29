@@ -8,7 +8,7 @@ cluster = "pantheon"
 charter = "Constellation observability: OTLP ingest, LGTM storage, Grafana dashboards."
 
 [substrate]
-kind      = "container"
+kind      = "otelcol"
 namespace = "hemera"
 
 [logic]
